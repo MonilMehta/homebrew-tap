@@ -1,6 +1,6 @@
 cask "perch" do
-  version "1.2"
-  sha256 "a81e1141e56db477274f27f19b4e5504234ca0260937fcc4fb85e765bb193d0e"
+  version "2.0"
+  sha256 "3811a5f568dfcf8a6d942ef1a75a6a200da77a5921b3e46781fe53e59b135673"
 
   url "https://github.com/MonilMehta/homebrew-tap/releases/download/perch-#{version}/Perch-#{version}.dmg"
   name "Perch"
